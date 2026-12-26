@@ -42,14 +42,14 @@
 
 | 文件 | 大小 | VirusTotal |
 | --- | --- | --- |
-| [`StopWindowsUpdate-v1.0.0.exe`](https://github.com/robert820/stop-windows-update-tool/releases/download/v1.0.0/StopWindowsUpdate-v1.0.0.exe) | `6.85 MB` | [VirusTotal](https://www.virustotal.com/gui/file/f9f1b35dec6127c3c79372fb06be410f128f9f1ffd220c9dabfa277a4a9f7388) |
+| [`StopWindowsUpdate-v1.0.1.exe`](https://github.com/robert820/stop-windows-update-tool/releases/download/v1.0.1/StopWindowsUpdate-v1.0.1.exe) | `6.87 MB` | [VirusTotal](https://www.virustotal.com/gui/file/67ffd55110487693ccf157724318bcc007cbb5e87846f58317ad098c1d06b046) |
 
 <details><summary><strong>SHA-256 哈希值与验证命令</strong></summary>
 
-`f9f1b35dec6127c3c79372fb06be410f128f9f1ffd220c9dabfa277a4a9f7388`
+`67ffd55110487693ccf157724318bcc007cbb5e87846f58317ad098c1d06b046`
 
 ```powershell
-certutil -hashfile StopWindowsUpdate-v1.0.0.exe SHA256
+certutil -hashfile StopWindowsUpdate-v1.0.1.exe SHA256
 ```
 
 </details>
@@ -58,7 +58,7 @@ certutil -hashfile StopWindowsUpdate-v1.0.0.exe SHA256
 
 ## 快速上手
 
-1. 以**管理员身份**运行 `StopWindowsUpdate-v1.0.0.exe`（单文件免安装）。
+1. 以**管理员身份**运行 `StopWindowsUpdate-v1.0.1.exe`（单文件免安装）。
 2. 在主页选择更新模式并点击“应用”，状态栏会显示当前结果。
 3. 需要时随时切回“恢复正常更新”，即可按备份还原原始设置。
 

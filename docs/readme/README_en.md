@@ -42,14 +42,14 @@ Visit [GitHub Releases](https://github.com/robert820/stop-windows-update-tool/re
 
 | File | Size | VirusTotal |
 | --- | --- | --- |
-| [`StopWindowsUpdate-v1.0.0.exe`](https://github.com/robert820/stop-windows-update-tool/releases/download/v1.0.0/StopWindowsUpdate-v1.0.0.exe) | `6.85 MB` | [VirusTotal](https://www.virustotal.com/gui/file/f9f1b35dec6127c3c79372fb06be410f128f9f1ffd220c9dabfa277a4a9f7388) |
+| [`StopWindowsUpdate-v1.0.1.exe`](https://github.com/robert820/stop-windows-update-tool/releases/download/v1.0.1/StopWindowsUpdate-v1.0.1.exe) | `6.87 MB` | [VirusTotal](https://www.virustotal.com/gui/file/67ffd55110487693ccf157724318bcc007cbb5e87846f58317ad098c1d06b046) |
 
 <details><summary><strong>SHA-256 hash and verification command</strong></summary>
 
-`f9f1b35dec6127c3c79372fb06be410f128f9f1ffd220c9dabfa277a4a9f7388`
+`67ffd55110487693ccf157724318bcc007cbb5e87846f58317ad098c1d06b046`
 
 ```powershell
-certutil -hashfile StopWindowsUpdate-v1.0.0.exe SHA256
+certutil -hashfile StopWindowsUpdate-v1.0.1.exe SHA256
 ```
 
 </details>
@@ -58,7 +58,7 @@ certutil -hashfile StopWindowsUpdate-v1.0.0.exe SHA256
 
 ## Quick Start
 
-1. Run `StopWindowsUpdate-v1.0.0.exe` **as administrator** (single portable file, no installation).
+1. Run `StopWindowsUpdate-v1.0.1.exe` **as administrator** (single portable file, no installation).
 2. Pick an update mode on the Home page and click Apply; the status banner shows the result.
 3. Switch back to Restore Normal Updates at any time to restore the original settings from the backup.
 
