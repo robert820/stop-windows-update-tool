@@ -66,8 +66,8 @@ certutil -hashfile StopWindowsUpdate-v1.0.1.exe SHA256
 
 | OS | Support | Notes |
 | --- | --- | --- |
-| Windows 11 / 10 (64-bit / 32-bit) | Full support | All three modes; administrator privileges required |
-| Windows 8.1 / 8, Windows 7 SP1 | Stop, restore and diagnostics | No Lock Current Version mode; these systems have no `UsoSvc` / `WaaSMedicSvc`, shown as not applicable in Diagnostics |
+| Windows 11 / 10 (64-bit / 32-bit) | Full support | All three modes; administrator privileges required; v1.0.1 launch and clean close (exit code 0) verified on Win10 64/32-bit |
+| Windows 8.1 / 8, Windows 7 SP1 (64-bit / 32-bit) | Stop, restore and diagnostics | No Lock Current Version mode; no `UsoSvc` / `WaaSMedicSvc`; v1.0.1 launch and clean close (exit code 0) verified across all 64/32-bit VMs |
 
 ## FAQ
 

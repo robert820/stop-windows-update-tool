@@ -66,8 +66,8 @@ certutil -hashfile StopWindowsUpdate-v1.0.1.exe SHA256
 
 | 作業系統 | 支援狀態 | 說明 |
 | --- | --- | --- |
-| Windows 11 / 10 (64-bit / 32-bit) | 完整支援 | 三種模式皆可使用；需系統管理員權限 |
-| Windows 8.1 / 8、Windows 7 SP1 | 支援停止、還原與診斷 | 不提供「僅鎖定目前大版本」；這些系統沒有 `UsoSvc`、`WaaSMedicSvc`，診斷頁顯示不適用 |
+| Windows 11 / 10 (64-bit / 32-bit) | 完整支援 | 三種模式皆可使用；需系統管理員權限；v1.0.1 已於 Win10 64/32 位元通過啟動與關閉驗證（結束碼 0） |
+| Windows 8.1 / 8、Windows 7 SP1 (64-bit / 32-bit) | 支援停止、還原與診斷 | 不提供「僅鎖定目前大版本」；沒有 `UsoSvc`、`WaaSMedicSvc`；v1.0.1 已於 64/32 位元全機隊通過啟動與關閉驗證（結束碼 0） |
 
 ## 常見問題
 
